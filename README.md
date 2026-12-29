@@ -37,4 +37,4 @@ A recorded call shows intent, not delivery. Check the resulting side effect sepa
 
 ## License and optional extras
 
-MIT. Built by AIVIN MEDIA with AI assistance. You can use this version independently, including in commercial projects. The optional paid [Tool Call Gate](https://aivinvideos.gumroad.com/l/tool-call-gate?utm_source=lite_readme&utm_medium=referral) adds batch policies, nested argument checks and JUnit reporting. Its input format is different. This repository contains only the free version.
+MIT. Built by AIVIN MEDIA with AI assistance. You can use this version independently, including in commercial projects. The [full MIT release](https://github.com/Alvin59567/aivin-agent-qa) adds batch policies, nested arguments, JUnit reporting, token costs and six offline MCP tools. [Try the retry example](https://aivin-agent-check.curvedhydrangea8.chatgpt.site/mcp-tools). The full kits use their own input formats.
